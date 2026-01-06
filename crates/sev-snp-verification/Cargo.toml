@@ -1,0 +1,22 @@
+[package]
+name = "sev-snp-verification"
+description = "CLI tool for calculating and verifying AMD SEV-SNP launch measurements"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "sev-snp-verification"
+path = "src/main.rs"
+
+[dependencies]
+sev-snp-measure.workspace = true
+sev-snp-verify.workspace = true
+clap.workspace = true
+hex.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]

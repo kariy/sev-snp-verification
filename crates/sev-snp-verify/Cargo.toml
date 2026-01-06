@@ -1,0 +1,18 @@
+[package]
+name = "sev-snp-verify"
+description = "Library for parsing and verifying AMD SEV-SNP attestation reports"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+sha2.workspace = true
+p384.workspace = true
+ecdsa.workspace = true
+hex.workspace = true
+zerocopy.workspace = true
+byteorder.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
